@@ -1,0 +1,22 @@
+@import "../../../scss-common/vars.scss";
+
+
+.logo{
+    font-size: 2rem;
+    text-align: center;
+    color: $text-secondary-color;
+   
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: $font-family-base;
+        transition: all .3s;
+        opacity: .8;
+
+    &:hover{
+        transform: scale(1.1);
+        opacity: 1;
+        transition: all .3s;
+    }
+}
